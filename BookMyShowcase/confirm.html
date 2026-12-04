@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="full">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking Confirmed – BookMyShowcase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo" aria-label="BookMyShowcase Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/>
+            <path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-title">BookMyShowcase</span>
+          <span class="brand-subtitle">Curated Live Experiences</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Book Tickets</a>
+        <a href="events.html" class="nav-link">Explore Events</a>
+        <a href="tickets.html" class="nav-link">My Passes</a>
+      </nav>
+
+      <div class="motion-control" role="group" aria-label="Animation control">
+        <span class="motion-label">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/>
+          </svg>
+          <span>Motion</span>
+        </span>
+        <button type="button" class="motion-btn active" data-motion-value="full">Full</button>
+        <button type="button" class="motion-btn" data-motion-value="subtle">Subtle</button>
+        <button type="button" class="motion-btn" data-motion-value="off">Off</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content page-transition confirm-wrapper">
+    <section class="card confirm-card" aria-labelledby="confirm-heading">
+      <div id="confirmation-details">
+        <div class="confirm-banner">
+          <div class="status-badge" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+          </div>
+          <span class="eyebrow eyebrow-success">E-Ticket Confirmed</span>
+          <h1 id="confirm-heading" class="card-title text-center">Your Tickets Are Ready!</h1>
+          <p class="card-description text-center" style="margin-bottom: 0;">
+            Present this digital pass at the venue entrance.
+          </p>
+        </div>
+
+        <div class="ticket-perforation" aria-hidden="true">
+          <span class="notch notch-left"></span>
+          <span class="dashed-line"></span>
+          <span class="notch notch-right"></span>
+        </div>
+
+        <div class="receipt-box">
+          <div class="receipt-row">
+            <span class="receipt-label">Booking ID</span>
+            <span class="receipt-value booking-id" id="confirm-id">-</span>
+          </div>
+          <div class="receipt-row">
+            <span class="receipt-label">Attendee Name</span>
+            <span class="receipt-value" id="confirm-name">-</span>
+          </div>
+          <div class="receipt-row">
+            <span class="receipt-label">Event</span>
+            <span class="receipt-value" id="confirm-event">-</span>
+          </div>
+          <div class="receipt-row">
+            <span class="receipt-label">Tickets</span>
+            <span class="receipt-value tabular-num" id="confirm-tickets">-</span>
+          </div>
+          <hr class="summary-divider" />
+          <div class="receipt-row total-row">
+            <span class="receipt-label">Total Paid</span>
+            <span class="receipt-value tabular-num" id="confirm-total">₹0</span>
+          </div>
+        </div>
+
+        <div class="confirm-actions">
+          <a href="index.html" class="btn btn-accent btn-full">Book Another Ticket</a>
+          <a href="tickets.html" class="btn btn-primary btn-full">View All My Passes</a>
+          <button type="button" class="btn btn-secondary btn-full" id="print-ticket-btn">Print / Save Pass</button>
+        </div>
+      </div>
+
+      <div id="no-booking-message" class="hidden empty-state">
+        <h2 class="card-title">No Booking Found</h2>
+        <p class="card-description">
+          It looks like you haven't booked any tickets yet.
+        </p>
+        <a href="index.html" class="btn btn-accent">Go to Booking Page</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 BookMyShowcase. Crafted for seamless event ticket booking.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

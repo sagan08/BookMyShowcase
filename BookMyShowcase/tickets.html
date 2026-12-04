@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="full">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Passes – BookMyShowcase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo" aria-label="BookMyShowcase Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/>
+            <path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-title">BookMyShowcase</span>
+          <span class="brand-subtitle">Curated Live Experiences</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Book Tickets</a>
+        <a href="events.html" class="nav-link">Explore Events</a>
+        <a href="tickets.html" class="nav-link active" aria-current="page">My Passes</a>
+      </nav>
+
+      <div class="motion-control" role="group" aria-label="Animation control">
+        <span class="motion-label">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/>
+          </svg>
+          <span>Motion</span>
+        </span>
+        <button type="button" class="motion-btn active" data-motion-value="full">Full</button>
+        <button type="button" class="motion-btn" data-motion-value="subtle">Subtle</button>
+        <button type="button" class="motion-btn" data-motion-value="off">Off</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content page-transition">
+    <section class="page-hero-compact reveal">
+      <div>
+        <span class="eyebrow">Saved in Browser</span>
+        <h1 class="card-title">My Digital Passes</h1>
+        <p class="card-description" style="margin-bottom: 0;">
+          All tickets you've booked on this device are stored here for quick access.
+        </p>
+      </div>
+
+      <button type="button" class="btn btn-secondary" id="clear-history-btn">Clear History</button>
+    </section>
+
+    <section id="passes-grid" class="passes-grid reveal" aria-label="Saved passes"></section>
+
+    <section id="passes-empty" class="card empty-state hidden">
+      <h2 class="card-title">No Passes Yet</h2>
+      <p class="card-description">
+        Once you confirm a booking, your digital e-ticket pass will appear right here.
+      </p>
+      <a href="index.html" class="btn btn-accent">Book Your First Ticket</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 BookMyShowcase. Crafted for seamless event ticket booking.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

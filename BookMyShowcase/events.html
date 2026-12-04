@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="full">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Events – BookMyShowcase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo" aria-label="BookMyShowcase Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/>
+            <path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-title">BookMyShowcase</span>
+          <span class="brand-subtitle">Curated Live Experiences</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Book Tickets</a>
+        <a href="events.html" class="nav-link active" aria-current="page">Explore Events</a>
+        <a href="tickets.html" class="nav-link">My Passes</a>
+      </nav>
+
+      <div class="motion-control" role="group" aria-label="Animation control">
+        <span class="motion-label">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/>
+          </svg>
+          <span>Motion</span>
+        </span>
+        <button type="button" class="motion-btn active" data-motion-value="full">Full</button>
+        <button type="button" class="motion-btn" data-motion-value="subtle">Subtle</button>
+        <button type="button" class="motion-btn" data-motion-value="off">Off</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content page-transition">
+    <section class="page-hero-compact reveal">
+      <div>
+        <span class="eyebrow">2026 Season Lineup</span>
+        <h1 class="card-title">Explore Featured Events</h1>
+        <p class="card-description" style="margin-bottom: 0;">
+          Filter by category and jump straight into booking with your event pre-selected.
+        </p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter events by category">
+        <button type="button" class="filter-chip active" data-filter="all">All Events</button>
+        <button type="button" class="filter-chip" data-filter="Concert">Concert</button>
+        <button type="button" class="filter-chip" data-filter="Movie">Movie</button>
+        <button type="button" class="filter-chip" data-filter="Comedy Show">Comedy Show</button>
+        <button type="button" class="filter-chip" data-filter="Sports">Sports</button>
+        <button type="button" class="filter-chip" data-filter="Tech Conference">Tech Conference</button>
+      </div>
+    </section>
+
+    <section class="catalog-grid reveal" id="events-catalog" aria-label="Event cards">
+      <article class="event-card" data-category="Concert">
+        <div class="event-card-banner">
+          <span class="event-badge">Concert</span>
+          <span class="event-card-price">₹1,200</span>
+        </div>
+        <div class="event-card-body">
+          <h2 class="event-card-title">Midnight Echoes Live Tour</h2>
+          <p class="event-card-meta">Sat, 7:30 PM &bull; Grand Arena Dome</p>
+          <p class="event-card-desc">
+            High-energy arena concert featuring immersive lighting, live acoustics, and special guest performers.
+          </p>
+          <a href="index.html?event=Concert#booking-studio" class="btn btn-accent btn-full">Book Concert</a>
+        </div>
+      </article>
+
+      <article class="event-card" data-category="Movie">
+        <div class="event-card-banner">
+          <span class="event-badge">Movie</span>
+          <span class="event-card-price">₹350</span>
+        </div>
+        <div class="event-card-body">
+          <h2 class="event-card-title">Starlight Odyssey (IMAX 2D)</h2>
+          <p class="event-card-meta">Daily Shows &bull; CinePlex Flagship</p>
+          <p class="event-card-desc">
+            Opening-weekend premiere in crystal-clear laser projection with Dolby Atmos surround sound.
+          </p>
+          <a href="index.html?event=Movie#booking-studio" class="btn btn-accent btn-full">Book Movie</a>
+        </div>
+      </article>
+
+      <article class="event-card" data-category="Comedy Show">
+        <div class="event-card-banner">
+          <span class="event-badge">Comedy Show</span>
+          <span class="event-card-price">₹600</span>
+        </div>
+        <div class="event-card-body">
+          <h2 class="event-card-title">After Hours Stand-Up Special</h2>
+          <p class="event-card-meta">Fri, 8:00 PM &bull; The Velvet Mic Club</p>
+          <p class="event-card-desc">
+            90 minutes of unscripted crowd work and brand-new material from top touring comedians.
+          </p>
+          <a href="index.html?event=Comedy%20Show#booking-studio" class="btn btn-accent btn-full">Book Comedy Show</a>
+        </div>
+      </article>
+
+      <article class="event-card" data-category="Sports">
+        <div class="event-card-banner">
+          <span class="event-badge">Sports</span>
+          <span class="event-card-price">₹950</span>
+        </div>
+        <div class="event-card-body">
+          <h2 class="event-card-title">Premier T20 Night Clash</h2>
+          <p class="event-card-meta">Sun, 7:00 PM &bull; National Stadium</p>
+          <p class="event-card-desc">
+            Floodlit rivalry showdown with lower-bowl pavilion access and electric stadium atmosphere.
+          </p>
+          <a href="index.html?event=Sports#booking-studio" class="btn btn-accent btn-full">Book Sports</a>
+        </div>
+      </article>
+
+      <article class="event-card" data-category="Tech Conference">
+        <div class="event-card-banner">
+          <span class="event-badge">Tech Conference</span>
+          <span class="event-card-price">₹1,500</span>
+        </div>
+        <div class="event-card-body">
+          <h2 class="event-card-title">NextGen Builders Summit 2026</h2>
+          <p class="event-card-meta">Thu, 9:30 AM &bull; Innovation Convention Hall</p>
+          <p class="event-card-desc">
+            Full-day pass covering AI engineering, design systems, live demos, and networking lounges.
+          </p>
+          <a href="index.html?event=Tech%20Conference#booking-studio" class="btn btn-accent btn-full">Book Tech Conference</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 BookMyShowcase. Crafted for seamless event ticket booking.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
